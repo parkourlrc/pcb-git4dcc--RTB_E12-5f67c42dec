@@ -8,9 +8,9 @@ This module implements a compact 12-channel WS2811 PCB designed to fit within a 
 <details>
 <summary>See also</summary>
 
-- [RTB_E10](https://github.com/git4dcc/RTB_E10)
-- [RTB_E13](https://github.com/git4dcc/RTB_E13)
-- [RTB_E15](https://github.com/git4dcc/RTB_E15)
+- [RTB_E10](/../../../../git4dcc/RTB_E10)
+- [RTB_E13](/../../../../git4dcc/RTB_E13)
+- [RTB_E15](/../../../../git4dcc/RTB_E15)
 
 </details>
 
